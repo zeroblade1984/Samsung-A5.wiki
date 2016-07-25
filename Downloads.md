@@ -4,6 +4,12 @@ Section for Downloads and Changelog
 All Images/Packages are flashable via **TWRP**.
 
 ***
+## 07-25-2016
+* Production build 3
+* Minor Kernel changes(debugging)
+
+Grab builds here: [:package:](https://www.androidfilehost.com/?fid=24651442761498679)<br>
+
 ## 05-16-2016
 * Production build 2
 * Fixed Orientation sensor issue
